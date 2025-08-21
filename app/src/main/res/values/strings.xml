@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TestProg</string>
+    <string name="welcomeText">Weather now</string>
+</resources>
